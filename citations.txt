@@ -1,0 +1,132 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-GENERATED MEDIA
+------------------
+File: images/feature-design.jpg
+Tool:Gemini AI
+Prompt:three kittens in cat strollers eating sashimi with an astonishing Itsukushima
+Shrine view.
+
+File: images/gallery-1.jpg
+Tool:Gemini AI
+Prompt:A modern dark desk with an open laptop showing some User designs apps icons including Canva portraying the name Ruth Hernandez and “Multimedia Software Portfolio” as the title portraying a Futuristic, clean and professional style.
+
+File: media/my-song.mp3
+Tool:Suno (AI)
+Prompt:A cinematic chill beat blending a warm electronic rhythm with soft piano and saxophone, maintaining a smooth mid-tempo focus. The composition is gradual, beginning with a short but intimate, calm acoustic intro before expanding into a rich, crescendo momentum and lastly fading back out to a warm end.
+
+MEDIA SOURCES
+-------------
+What it is:
+  File:images/hero-1.png
+  Source:Made by me
+  URL:
+  License:Original work
+
+  File: images/hero-2.jpg
+  Source: Pexels
+  URL: https://images.pexels.com/photos/6749417/pexels-photo-6749417.jpeg
+  License: Pexels License (Free to use)
+
+  File: images/hero-3.jpg
+  Source: Pexels
+  URL: https://images.pexels.com/photos/29506604/pexels-photo-29506604.jpeg
+  License: Pexels License (Free to use)
+
+  File:images/headshot.jpg
+  Source:profile photo
+  URL:
+  License:Original work
+
+  File:images/about-hero.jpg
+  Source:Canva
+  URL:https://canva.link/i4qouaql57rtjkv
+  License:Original work
+
+  File:images/projects-hero.jpg
+  Source:Canva
+  URL:https://canva.link/q9fbtu5ydi42a1c
+  License:Original work
+
+  File:images/poster.jpg
+  Source: destination poster
+  URL:
+  License:Original work
+  
+  File:images/midterm.jpg
+  Source: Canva
+  URL:https://canva.link/5p3tm1my3x67t2p
+  License:Original work
+
+  File:images/gallery-2.jpg
+  Source: Canva
+  URL:
+  License:Original Work
+
+  File:images/gallery-3.jpg
+  Source: Canva
+  URL:
+  License:Original Work
+
+  File:images/gallery-4.jpg
+  Source: Canva
+  URL:
+  License:Original Work
+
+  File:images/gallery-5.jpg
+  Source: Canva
+  URL:
+  License:Original Work
+
+  File:images/gallery-6.jpg
+  Source: Canva
+  URL:
+  License:Original Work
+
+  File:images/video-poster.jpg
+  Source: Video Screenshot
+  URL:
+  License:Original Work
+
+  File:images/song-cover.jpg
+  Source: Suno
+  URL: https://cdn2.suno.ai/image_26bc3c30-0ae1-426f-8a99-7f41fc62e4ba.jpeg?width=360
+  License:Suno (AI)
+
+  File:images/multimedia-hero.jpg
+  Source: Canva
+  URL: https://canva.link/q9fbtu5ydi42a1c
+  License:Original Work
+
+  File:media/my-video.mp4
+  Source: Canva
+  URL: https://canva.link/1o1ztx9dtdsyzhn
+  License:Original Work
+
+  File:images/contact-hero.jpg
+  Source: Canva
+  URL: https://canva.link/i4qouaql57rtjkv
+  License:Original Work
+
+  File:ITE 170 - Fall Semester Form
+  Source: Formspree
+  URL: https://formspree.io/f/mqpbzrpj
+  License:
+
+Font
+  Name: Lexend
+  Source:   Google Fonts
+  URL: https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap
+  License:  SIL Open Font License
+
+  Name: Space Grotesk
+  Source:   Google Fonts
+  URL: https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT

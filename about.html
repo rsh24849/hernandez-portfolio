@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== HEAD: page setup (nothing here is visible on the page itself) ===== -->
+  <!-- charset tells the browser how to read text characters;
+       viewport makes the page scale correctly on phones and tablets -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- The text shown in the browser tab and in search results -->
+  <title>About – Ruth Hernandez</title>
+
+  <!-- Links this page to its external stylesheet (all the visual styling) -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/about.css" />
+  <!-- Loads the Phosphor icon library so we can use <i class="ph ..."> icons -->
+  <script defer src="https://unpkg.com/@phosphor-icons/web@2.1.2"></script>
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAVBAR: fixed bar across the top of every page ===== -->
+  <!-- Contains the site name (brand), the desktop menu links, and a
+       hamburger button that only appears on small screens -->
+  <header>
+    <!-- Site logo/name; clicking it returns to the home page -->
+    <a class="brand" href="index.html">Ruth<span>Hernandez</span></a>
+    <!-- Desktop menu (hidden on phones); "active" highlights the current page -->
+    <nav class="desktop-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="multimedia.html">Multimedia</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <!-- Hamburger button (phones only); onclick runs the JavaScript function
+         toggleMobileNav() to open/close the slide-in menu below -->
+    <button class="mobile-toggle" aria-label="Open menu" onclick="toggleMobileNav()"><span></span></button>
+  </header>
+
+  <!-- ===== MOBILE NAV: slide-in menu panel for small screens ===== -->
+  <!-- Hidden off-screen by default; CSS slides it in when JavaScript adds
+       the "open" class. Each link also closes the menu when tapped. -->
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="index.html"      onclick="toggleMobileNav()">Home</a>
+    <a href="about.html" class="active" onclick="toggleMobileNav()">About</a>
+    <a href="projects.html"   onclick="toggleMobileNav()">Projects</a>
+    <a href="multimedia.html" onclick="toggleMobileNav()">Multimedia</a>
+    <a href="contact.html"    onclick="toggleMobileNav()">Contact</a>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <!-- padding-top:64px pushes content down so the fixed header doesn't cover it -->
+  <main class="page-main">
+
+    <!-- ===== HERO SECTION: big dark banner at the top of the page ===== -->
+    <!-- Uses a full-width background image with the page title layered on top -->
+    <section class="page-hero hero-image">
+
+      <!-- Decorative background photo that fills the whole hero.
+           alt="" + aria-hidden hide it from screen readers since it is
+           decoration, not content -->
+      <img
+        class="page-hero-media"
+        src="images/about-hero.jpg"
+        alt="pink background with international flags, a soccer net and a multimedia disk" />
+
+      <!-- The text that sits on top of the hero image -->
+      <div class="page-hero-content">
+        <!-- Small pill-shaped label ("eyebrow") above the main heading -->
+        <span class="page-hero-eyebrow">
+          <i class="ph-fill ph-sparkle" aria-hidden="true"></i>
+          About Me
+        </span>
+        <h1>Hi, I'm Ruth</h1>
+        <p> IST Student at NOVA · Soccer & culture enthusiast. Curious mind.</p>
+
+        <!-- Row of decorative circular icons under the intro text -->
+        <div class="page-hero-icons" aria-hidden="true">
+          <i class="ph ph-radio" title="Song"></i>
+          <i class="ph ph-film-strip" title="Video"></i>
+          <i class="ph ph-image" title="Images"></i>
+          <i class="ph ph-palette" title="Design"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BIO SECTION: profile photo + "My Story" paragraphs ===== -->
+    <!-- Two-column layout: photo on the left, text on the right
+         (stacks into one column on small screens via CSS) -->
+    <section class="bio-section">
+      <div class="bio-inner">
+
+        <!-- Left column: profile photo inside a gradient frame.
+             "fade-up" makes it animate in when scrolled into view -->
+        <div class="bio-photo fade-up">
+          <div class="bio-photo-frame">
+            <img src="images/headshot.jpg" alt="outdoor headshot wearing a brown dress" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Right column: the written bio -->
+        <div class="bio-text fade-up">
+
+          <!-- Small uppercase label above the heading -->
+          <span class="section-label">My Story</span>
+
+          <h2>Ruth Hernandez </h2>
+
+          <p>
+              I was born in El Salvador, where I spent my childhood and teen years with my loved ones. It wasn't until 2023 that my turning point came in, when I moved here to start a new life from scratch. It wasn't easy, but I couldn't be more grateful for everything I have achieved so far. I chose NOVA for its practical approach to learning and the opportunity to turn my curiosity into a career. I genuinely enjoy challenges, and thanks to multimedia, I have learned to use tools to solve problems creatively and turn ideas into meaningful visual designs.
+          </p>
+          <p>
+            Moving forward, my goal is to use what I am learning to create high-quality content that follows strong visual design and accessibility principles. What excites me most about working with media content is to build digital spaces that are not only visually engaging, but also inclusive and easy for everyone to navigate. Above all, I want to use my multimedia skills to help people and contribute to a safer and more reliable online networking experience.
+          </p>
+          <p>
+            I love watching soccer and catching big matches whenever I can. Connecting with people from different backgrounds is another thing I really value, because it reminds me how important our roots are and that we are all the same.
+          </p>
+
+          <!-- "At a glance" card: quick facts, one icon + label + value per row -->
+          <div class="glance">
+            <div class="glance-title">At a glance</div>
+            <div class="glance-row">
+              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <span class="glance-label">Location</span>
+              <span class="glance-value">Northern Virginia Community College, Manassas Campus</span>
+            </div>
+            <div class="glance-row">
+              <i class="ph ph-graduation-cap" aria-hidden="true"></i>
+              <span class="glance-label">Program</span>
+              <span class="glance-value">ITE 170</span>
+            </div>
+            <div class="glance-row">
+              <i class="ph ph-star" aria-hidden="true"></i>
+              <span class="glance-label">Semester</span>
+              <span class="glance-value">Fall 2026</span>
+            </div>
+            <div class="glance-row">
+              <i class="ph ph-lightbulb" aria-hidden="true"></i>
+              <span class="glance-label">Passion</span>
+              <span class="glance-value">Bringing Ideas to life</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION: vertical timeline of courses/experience ===== -->
+    <!-- Each timeline-item = one entry: a round dot (icon) plus text.
+         "active" dot = current course; "done" dots = completed steps -->
+    <section class="edu-section">
+      <div class="edu-inner">
+        <span class="section-label fade-up">Education</span>
+        <h2 class="fade-up">My learning journey</h2>
+
+        <div class="timeline">
+
+          <!-- Timeline entry 1: the current course (highlighted dot) -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-dot active"><i class="ph ph-star" aria-hidden="true"></i></div>
+            <div class="timeline-content">
+              <div class="meta">Fall Semester 2026</div>
+              <h3>ITE 170 — Multimedia Capstone</h3>
+              <p>
+                A space focused to share my Multimedia Software learning journey including an original Suno song, a video, images, posters, and Canva Design School certificates.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline entry 2: a completed course or experience (check-mark dot) -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-dot done"><i class="ph ph-check" aria-hidden="true"></i></div>
+            <div class="timeline-content">
+              <div class="meta">Earlier</div>
+              <h3>Previous Experience</h3>
+              <p>Working in a retail store taught me how to engage people quickly and motivated me to dig deeper and create appealing digital designs adapted to today's pace. </p>
+            </div>
+          </div>
+
+          <!-- Timeline entry 3: background before NOVA (check-mark dot) -->
+          <div class="timeline-item fade-up">
+            <div class="timeline-dot done"><i class="ph ph-check" aria-hidden="true"></i></div>
+            <div class="timeline-content">
+              <div class="meta">Before NOVA</div>
+              <h3>What brought me to multimedia?</h3>
+              <p>I started out with barely any multimedia experience, just curious to learn and try new things along the way. Having a great mentor made a huge difference in helping me build confidence and improve my skills.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CALL-TO-ACTION BAND: invites visitors to the Projects page ===== -->
+    <section class="cta-band">
+      <div class="cta-inner fade-up">
+        <div class="cta-text">
+          <h2>Ready to see my work?</h2>
+          <p>See my poster, midterm exam, and Canva certificates.</p>
+        </div>
+        <a href="projects.html" class="btn-primary">View Projects <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: copyright line shown at the bottom of every page ===== -->
+  <footer>
+    <p>© Ruth Hernandez · ITE 170 · Multimedia Capstone · NOVA Annandale</p>
+  </footer>
+
+  <!-- ===== JAVASCRIPT: small scripts that make the page interactive ===== -->
+  <script>
+    // Opens/closes the mobile menu.
+    // Adding or removing the "open" class lets the CSS slide the panel in or out.
+    function toggleMobileNav() {
+      document.getElementById("mobileNav").classList.toggle("open");
+    }
+
+    // Closes the mobile menu if the user clicks anywhere OUTSIDE of it.
+    // "e" is the click event; e.target is the exact element that was clicked.
+    document.addEventListener("click", function(e) {
+      const nav = document.getElementById("mobileNav");           // the slide-in menu
+      const toggle = document.querySelector(".mobile-toggle");    // the hamburger button
+      // If the click was not inside the menu and not on the button, close the menu
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) nav.classList.remove("open");
+    });
+
+    // Scroll animation: an IntersectionObserver "watches" elements and tells us
+    // when they scroll into the visible part of the screen.
+    const observer = new IntersectionObserver(
+      function(entries) {
+        entries.forEach(function(entry) {
+          // When an element becomes visible, add the "visible" class (CSS fades
+          // it in) and stop watching it so the animation only runs once.
+          if (entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); }
+        });
+      },
+      // threshold 0.1 = trigger when 10% of the element is visible;
+      // rootMargin -40px = wait until it is 40px above the bottom edge
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+    );
+    // Find every element with the "fade-up" class and start watching it
+    document.querySelectorAll(".fade-up").forEach(function(el) { observer.observe(el); });
+  </script>
+
+</body>
+</html>
